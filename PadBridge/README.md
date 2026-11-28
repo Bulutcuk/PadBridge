@@ -17,7 +17,7 @@ mouse + keyboard. It is game-agnostic and never reads or modifies any game or it
 ## Build from source
 Requires Windows 10/11 x64 and the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 ```
-git clone <your-repo-url>
+git clone https://github.com/Bulutcuk/PadBridge.git
 cd PadBridge
 build.bat        # output: publish\PadBridge.exe
 ```
