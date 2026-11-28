@@ -67,3 +67,4 @@ rebindable; the in-game action each Xbox button performs depends on the game.
 
 ## License
 MIT — see [LICENSE](LICENSE). Fonts: Titan One & Lilita One (SIL OFL, see `Assets/Fonts/OFL.txt`).
+<img width="1533" height="1037" alt="image" src="https://github.com/user-attachments/assets/6a3c01b9-c1dd-4881-b62b-48c9b5c5bb29" />
