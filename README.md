@@ -1,6 +1,6 @@
 # PadBridge
 
-## Build from source
+## Build from source (How to download)
 Requires Windows 10/11 x64 and the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 ```
 git clone https://github.com/Bulutcuk/PadBridge.git
